@@ -77,8 +77,8 @@ function renderCart() {
         const title = work.querySelector('.work_title').textContent
 
         total += item.qty
-        html += `
-            <li class="cart_item" data-id="${item.id}">
+        html += 
+            `<li class="cart_item" data-id="${item.id}">
                 <img src="${work.querySelector('img').src}" alt="${title}">
                 <div class="cart_info">
                     <h4>${title}</h4>
@@ -92,8 +92,7 @@ function renderCart() {
                     </div>
                     <button class="cart_remove" data-action="remove">×</button>
                 </div>
-            </li>
-        `
+            </li>`
     })
 
     cartList.innerHTML = html
@@ -146,7 +145,7 @@ document.querySelector('.cart_clear').onclick = () => {
 
 renderCart()
 
-// потрійний клік
+// трибл клік
 const codeTitle = document.querySelector('#service-2 .service_title')
 
 codeTitle.onclick = e => {
