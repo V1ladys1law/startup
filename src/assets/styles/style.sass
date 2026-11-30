@@ -367,9 +367,24 @@ header
     flex-wrap: nowrap
 
 .slider_item
-    flex: 0 0 calc(100% / var(--per-view, 4))
+    flex: 0 0 100%
     min-width: 0
     padding: 0 15px
+
+    +media(480)
+        flex-basis: 50%
+
+    +media(1024)
+        flex-basis: 25%
+
+.clients .slider_item
+    flex-basis: 50%
+
+    +media(480)
+        flex-basis: 33.333%
+
+    +media(1024)
+        flex-basis: 20%
 
 .slider_btn
     position: absolute
