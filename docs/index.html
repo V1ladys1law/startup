@@ -14,25 +14,32 @@
   <body>
     <div class="overlay"></div>
     <header id="home">
-      <div class="wrapper header_wrapper menu_flex">
-        <div class="logo"><a href="index.html"><span class="nazva">Startup</span></a></div>
-            <button class="burger" type="button" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-            <div class="navigation">
-              <button class="x" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
-              <div class="lopata">
-                <nav>
-                  <ul class="menu">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#works">Works</a></li>
-                    <li><a href="#blog">Blog</a></li>
-                    <li><a href="#clients">Clients</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                  </ul>
-                </nav>
-              </div>
-            </div>
+      <div class="topbar">
+        <div class="wrapper header_wrapper menu_flex">
+          <div class="logo"><a href="index.html"><span class="nazva">Startup</span></a></div>
+          <div class="header_right">
+                <button class="burger" type="button" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+                <div class="navigation">
+                  <button class="x" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+                  <div class="lopata">
+                    <nav>
+                      <ul class="menu">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#works">Works</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#clients">Clients</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li>
+                          <button class="cart_open" type="button">Cart</button>
+                        </li>
+                      </ul>
+                    </nav>
+                  </div>
+                </div>
+          </div>
+        </div>
       </div>
       <div class="hero wrapper">
         <h1 class="hero_title">Welcome to Startup</h1>
@@ -47,24 +54,21 @@
             <p class="section_subtitle">We offer ipsum dolor sit amet, consetetur sadipscing elitr amet</p>
           </div>
           <div class="services">
-                <article class="service">
-                  <div class="service_icon active"><svg viewBox="0 0 40 40"><text x="20" y="30" text-anchor="middle" font-size="32" font-weight="bold" font-family="Georgia, serif" fill="currentColor">A</text></svg>
-                  </div>
-                  <h3 class="service_title">Clean Typography</h3>
-                  <p class="service_text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima maxime quam architecto quo inventore harum ex magni, dicta impedit. Lorem ipsum.</p>
-                </article>
-                <article class="service">
-                  <div class="service_icon"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 12L6 20l8 8M26 12l8 8-8 8M23 9l-6 22"/></svg>
-                  </div>
-                  <h3 class="service_title">Rock Solid Code</h3>
-                  <p class="service_text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima maxime quam architecto quo inventore harum ex magni, dicta impedit. Lorem ipsum.</p>
-                </article>
-                <article class="service">
-                  <div class="service_icon"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3"><circle cx="20" cy="20" r="14"/><circle cx="20" cy="20" r="6"/><path d="M10 10l6 6M30 10l-6 6M10 30l6-6M30 30l-6-6"/></svg>
-                  </div>
-                  <h3 class="service_title">Expert Support</h3>
-                  <p class="service_text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima maxime quam architecto quo inventore harum ex magni, dicta impedit. Lorem ipsum.</p>
-                </article>
+            <article class="service" id="service-1">
+              <div class="service_icon"><svg viewBox="0 0 40 40"><text x="20" y="30" text-anchor="middle" font-size="32" font-weight="bold" font-family="Georgia, serif" fill="currentColor">A</text></svg></div>
+              <h3 class="service_title">Clean Typography</h3>
+              <p class="service_text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima maxime quam architecto quo inventore harum ex magni, dicta impedit. Lorem ipsum.</p>
+            </article>
+            <article class="service" id="service-2">
+              <div class="service_icon"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 12L6 20l8 8M26 12l8 8-8 8M23 9l-6 22"/></svg></div>
+              <h3 class="service_title">Rock Solid Code</h3>
+              <p class="service_text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima maxime quam architecto quo inventore harum ex magni, dicta impedit. Lorem ipsum.</p>
+            </article>
+            <article class="service" id="service-3">
+              <div class="service_icon"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3"><circle cx="20" cy="20" r="14"/><circle cx="20" cy="20" r="6"/><path d="M10 10l6 6M30 10l-6 6M10 30l6-6M30 30l-6-6"/></svg></div>
+              <h3 class="service_title">Expert Support</h3>
+              <p class="service_text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima maxime quam architecto quo inventore harum ex magni, dicta impedit. Lorem ipsum.</p>
+            </article>
           </div>
         </div>
       </section>
@@ -78,23 +82,49 @@
             <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sediam nonumy eirmod tempor invidunt ut labore et dolore aliquyam erat, sed diam voluptua. At vero eos et accusam et justo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor et dolore aliquyam erat. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt.</p>
             <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sediam nonumy eirtempor invidunt ut labore et dolore aliquyam erat, sed diam voluptua. At vero eos eaccusam et justo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor et dolore aliquyam erat. Loreipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod.</p>
           </div>
-          <div class="team">
-                <article class="team_member"><img class="team_photo" src="./assets/images/team-1.jpg" alt="Md. Khalil Uddin">
-                  <h3 class="team_name">Md. Khalil Uddin</h3>
-                  <p class="team_role">Head of Ideas</p>
-                </article>
-                <article class="team_member"><img class="team_photo" src="./assets/images/team-2.jpg" alt="Rubel Miah">
-                  <h3 class="team_name">Rubel Miah</h3>
-                  <p class="team_role">Lead WordPress Developer</p>
-                </article>
-                <article class="team_member"><img class="team_photo" src="./assets/images/team-3.jpg" alt="Shamim Mia">
-                  <h3 class="team_name">Shamim Mia</h3>
-                  <p class="team_role">Sr. Web Developer</p>
-                </article>
-                <article class="team_member"><img class="team_photo" src="./assets/images/team-4.jpg" alt="John Doe">
-                  <h3 class="team_name">John Doe</h3>
-                  <p class="team_role">Front-end Developer</p>
-                </article>
+          <div class="slider" id="team-slider" data-delay="0">
+            <button class="slider_btn slider_prev" type="button" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <div class="slider_viewport">
+              <div class="slider_track">
+                <div class="slider_item">
+                      <article class="team_member" id="member-1">
+                        <div class="team_photo"><img src="./assets/images/team-1.jpg" alt="Md. Khalil Uddin">
+                          <div class="team_mask"><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8V6.5c0-.8.2-1.2 1.3-1.2H17V2h-2.6C11.6 2 10 3.7 10 6.2V8H8v3.3h2V22h4V11.3h2.6L17 8h-3z"/></svg></a><a href="#" aria-label="Twitter"><svg viewBox="0 0 640 640"><path d="M523.4 215.7C523.7 220.2 523.7 224.8 523.7 229.3C523.7 368 418.1 527.9 225.1 527.9C165.6 527.9 110.4 510.7 64 480.8C72.4 481.8 80.6 482.1 89.3 482.1C138.4 482.1 183.5 465.5 219.6 437.3C173.5 436.3 134.8 406.1 121.5 364.5C128 365.5 134.5 366.1 141.3 366.1C150.7 366.1 160.1 364.8 168.9 362.5C120.8 352.8 84.8 310.5 84.8 259.5L84.8 258.2C98.8 266 115 270.9 132.2 271.5C103.9 252.7 85.4 220.5 85.4 184.1C85.4 164.6 90.6 146.7 99.7 131.1C151.4 194.8 229 236.4 316.1 240.9C314.5 233.1 313.5 225 313.5 216.9C313.5 159.1 360.3 112 418.4 112C448.6 112 475.9 124.7 495.1 145.1C518.8 140.6 541.6 131.8 561.7 119.8C553.9 144.2 537.3 164.6 515.6 177.6C536.7 175.3 557.2 169.5 576 161.4C561.7 182.2 543.8 200.7 523.4 215.7z"/></svg></a><a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M6.9 8.5H3.5V20h3.4V8.5zM5.2 3.5a2 2 0 100 4 2 2 0 000-4zM20 20h-3.4v-5.6c0-1.4-.5-2.3-1.7-2.3-1 0-1.5.7-1.8 1.3-.1.2-.1.5-.1.8V20H9.6V8.5h3.4v1.6c.4-.7 1.3-1.8 3.2-1.8 2.4 0 3.8 1.5 3.8 4.7V20z"/></svg></a></div>
+                        </div>
+                        <h3 class="team_name">Md. Khalil Uddin</h3>
+                        <p class="team_role">Head of Ideas</p>
+                      </article>
+                </div>
+                <div class="slider_item">
+                      <article class="team_member" id="member-2">
+                        <div class="team_photo"><img src="./assets/images/team-2.jpg" alt="Rubel Miah">
+                          <div class="team_mask"><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8V6.5c0-.8.2-1.2 1.3-1.2H17V2h-2.6C11.6 2 10 3.7 10 6.2V8H8v3.3h2V22h4V11.3h2.6L17 8h-3z"/></svg></a><a href="#" aria-label="Twitter"><svg viewBox="0 0 640 640"><path d="M523.4 215.7C523.7 220.2 523.7 224.8 523.7 229.3C523.7 368 418.1 527.9 225.1 527.9C165.6 527.9 110.4 510.7 64 480.8C72.4 481.8 80.6 482.1 89.3 482.1C138.4 482.1 183.5 465.5 219.6 437.3C173.5 436.3 134.8 406.1 121.5 364.5C128 365.5 134.5 366.1 141.3 366.1C150.7 366.1 160.1 364.8 168.9 362.5C120.8 352.8 84.8 310.5 84.8 259.5L84.8 258.2C98.8 266 115 270.9 132.2 271.5C103.9 252.7 85.4 220.5 85.4 184.1C85.4 164.6 90.6 146.7 99.7 131.1C151.4 194.8 229 236.4 316.1 240.9C314.5 233.1 313.5 225 313.5 216.9C313.5 159.1 360.3 112 418.4 112C448.6 112 475.9 124.7 495.1 145.1C518.8 140.6 541.6 131.8 561.7 119.8C553.9 144.2 537.3 164.6 515.6 177.6C536.7 175.3 557.2 169.5 576 161.4C561.7 182.2 543.8 200.7 523.4 215.7z"/></svg></a><a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M6.9 8.5H3.5V20h3.4V8.5zM5.2 3.5a2 2 0 100 4 2 2 0 000-4zM20 20h-3.4v-5.6c0-1.4-.5-2.3-1.7-2.3-1 0-1.5.7-1.8 1.3-.1.2-.1.5-.1.8V20H9.6V8.5h3.4v1.6c.4-.7 1.3-1.8 3.2-1.8 2.4 0 3.8 1.5 3.8 4.7V20z"/></svg></a></div>
+                        </div>
+                        <h3 class="team_name">Rubel Miah</h3>
+                        <p class="team_role">Lead WordPress Developer</p>
+                      </article>
+                </div>
+                <div class="slider_item">
+                      <article class="team_member" id="member-3">
+                        <div class="team_photo"><img src="./assets/images/team-3.jpg" alt="Shamim Mia">
+                          <div class="team_mask"><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8V6.5c0-.8.2-1.2 1.3-1.2H17V2h-2.6C11.6 2 10 3.7 10 6.2V8H8v3.3h2V22h4V11.3h2.6L17 8h-3z"/></svg></a><a href="#" aria-label="Twitter"><svg viewBox="0 0 640 640"><path d="M523.4 215.7C523.7 220.2 523.7 224.8 523.7 229.3C523.7 368 418.1 527.9 225.1 527.9C165.6 527.9 110.4 510.7 64 480.8C72.4 481.8 80.6 482.1 89.3 482.1C138.4 482.1 183.5 465.5 219.6 437.3C173.5 436.3 134.8 406.1 121.5 364.5C128 365.5 134.5 366.1 141.3 366.1C150.7 366.1 160.1 364.8 168.9 362.5C120.8 352.8 84.8 310.5 84.8 259.5L84.8 258.2C98.8 266 115 270.9 132.2 271.5C103.9 252.7 85.4 220.5 85.4 184.1C85.4 164.6 90.6 146.7 99.7 131.1C151.4 194.8 229 236.4 316.1 240.9C314.5 233.1 313.5 225 313.5 216.9C313.5 159.1 360.3 112 418.4 112C448.6 112 475.9 124.7 495.1 145.1C518.8 140.6 541.6 131.8 561.7 119.8C553.9 144.2 537.3 164.6 515.6 177.6C536.7 175.3 557.2 169.5 576 161.4C561.7 182.2 543.8 200.7 523.4 215.7z"/></svg></a><a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M6.9 8.5H3.5V20h3.4V8.5zM5.2 3.5a2 2 0 100 4 2 2 0 000-4zM20 20h-3.4v-5.6c0-1.4-.5-2.3-1.7-2.3-1 0-1.5.7-1.8 1.3-.1.2-.1.5-.1.8V20H9.6V8.5h3.4v1.6c.4-.7 1.3-1.8 3.2-1.8 2.4 0 3.8 1.5 3.8 4.7V20z"/></svg></a></div>
+                        </div>
+                        <h3 class="team_name">Shamim Mia</h3>
+                        <p class="team_role">Sr. Web Developer</p>
+                      </article>
+                </div>
+                <div class="slider_item">
+                      <article class="team_member" id="member-4">
+                        <div class="team_photo"><img src="./assets/images/team-4.jpg" alt="John Doe">
+                          <div class="team_mask"><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8V6.5c0-.8.2-1.2 1.3-1.2H17V2h-2.6C11.6 2 10 3.7 10 6.2V8H8v3.3h2V22h4V11.3h2.6L17 8h-3z"/></svg></a><a href="#" aria-label="Twitter"><svg viewBox="0 0 640 640"><path d="M523.4 215.7C523.7 220.2 523.7 224.8 523.7 229.3C523.7 368 418.1 527.9 225.1 527.9C165.6 527.9 110.4 510.7 64 480.8C72.4 481.8 80.6 482.1 89.3 482.1C138.4 482.1 183.5 465.5 219.6 437.3C173.5 436.3 134.8 406.1 121.5 364.5C128 365.5 134.5 366.1 141.3 366.1C150.7 366.1 160.1 364.8 168.9 362.5C120.8 352.8 84.8 310.5 84.8 259.5L84.8 258.2C98.8 266 115 270.9 132.2 271.5C103.9 252.7 85.4 220.5 85.4 184.1C85.4 164.6 90.6 146.7 99.7 131.1C151.4 194.8 229 236.4 316.1 240.9C314.5 233.1 313.5 225 313.5 216.9C313.5 159.1 360.3 112 418.4 112C448.6 112 475.9 124.7 495.1 145.1C518.8 140.6 541.6 131.8 561.7 119.8C553.9 144.2 537.3 164.6 515.6 177.6C536.7 175.3 557.2 169.5 576 161.4C561.7 182.2 543.8 200.7 523.4 215.7z"/></svg></a><a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M6.9 8.5H3.5V20h3.4V8.5zM5.2 3.5a2 2 0 100 4 2 2 0 000-4zM20 20h-3.4v-5.6c0-1.4-.5-2.3-1.7-2.3-1 0-1.5.7-1.8 1.3-.1.2-.1.5-.1.8V20H9.6V8.5h3.4v1.6c.4-.7 1.3-1.8 3.2-1.8 2.4 0 3.8 1.5 3.8 4.7V20z"/></svg></a></div>
+                        </div>
+                        <h3 class="team_name">John Doe</h3>
+                        <p class="team_role">Front-end Developer</p>
+                      </article>
+                </div>
+              </div>
+            </div>
+            <button class="slider_btn slider_next" type="button" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
           </div>
         </div>
       </section>
@@ -104,49 +134,76 @@
             <h2 class="section_title">Latest works</h2>
           </div>
           <ul class="filter">
-            <li><a class="active" href="#works">All</a></li>
-            <li><a href="#works">Branding</a></li>
-            <li><a href="#works">Design</a></li>
-            <li><a href="#works">Development</a></li>
-            <li><a href="#works">Strategy</a></li>
+            <li><a id="filter-all" href="#works" data-filter="all">All</a></li>
+            <li><a id="filter-branding" href="#works" data-filter="branding">Branding</a></li>
+            <li><a id="filter-design" href="#works" data-filter="design">Design</a></li>
+            <li><a id="filter-development" href="#works" data-filter="development">Development</a></li>
+            <li><a id="filter-strategy" href="#works" data-filter="strategy">Strategy</a></li>
           </ul>
-          <div class="works"><a class="work" href="#"><img src="./assets/images/work-1.jpg" alt="Hair Dresser">
+          <div class="works" id="works-list">
+                <article class="work" id="work-1" data-category="branding"><img src="./assets/images/work-1.jpg" alt="Hair Dresser">
                   <div class="work_hover">
                     <h3 class="work_title">Hair Dresser</h3>
-                    <p class="work_cat">Branding</p><span class="work_view">View &rsaquo;</span>
-                  </div></a><a class="work" href="#"><img src="./assets/images/work-2.jpg" alt="Peace Dove">
+                    <p class="work_cat">Branding</p>
+                    <button class="work_view" type="button">Add to cart</button>
+                  </div>
+                </article>
+                <article class="work" id="work-2" data-category="design"><img src="./assets/images/work-2.jpg" alt="Peace Dove">
                   <div class="work_hover">
                     <h3 class="work_title">Peace Dove</h3>
-                    <p class="work_cat">Design</p><span class="work_view">View &rsaquo;</span>
-                  </div></a><a class="work" href="#"><img src="./assets/images/work-3.jpg" alt="Workspace">
+                    <p class="work_cat">Design</p>
+                    <button class="work_view" type="button">Add to cart</button>
+                  </div>
+                </article>
+                <article class="work" id="work-3" data-category="branding"><img src="./assets/images/work-3.jpg" alt="Workspace">
                   <div class="work_hover">
                     <h3 class="work_title">Workspace</h3>
-                    <p class="work_cat">Branding</p><span class="work_view">View &rsaquo;</span>
-                  </div></a><a class="work" href="#"><img src="./assets/images/work-4.jpg" alt="Camera">
+                    <p class="work_cat">Branding</p>
+                    <button class="work_view" type="button">Add to cart</button>
+                  </div>
+                </article>
+                <article class="work" id="work-4" data-category="development"><img src="./assets/images/work-4.jpg" alt="Camera">
                   <div class="work_hover">
                     <h3 class="work_title">Camera</h3>
-                    <p class="work_cat">Development</p><span class="work_view">View &rsaquo;</span>
-                  </div></a><a class="work" href="#"><img src="./assets/images/work-5.jpg" alt="Bicycle">
+                    <p class="work_cat">Development</p>
+                    <button class="work_view" type="button">Add to cart</button>
+                  </div>
+                </article>
+                <article class="work" id="work-5" data-category="design"><img src="./assets/images/work-5.jpg" alt="Bicycle">
                   <div class="work_hover">
                     <h3 class="work_title">Bicycle</h3>
-                    <p class="work_cat">Design</p><span class="work_view">View &rsaquo;</span>
-                  </div></a><a class="work" href="#"><img src="./assets/images/work-6.jpg" alt="Notebook">
+                    <p class="work_cat">Design</p>
+                    <button class="work_view" type="button">Add to cart</button>
+                  </div>
+                </article>
+                <article class="work" id="work-6" data-category="strategy"><img src="./assets/images/work-6.jpg" alt="Notebook">
                   <div class="work_hover">
                     <h3 class="work_title">Notebook</h3>
-                    <p class="work_cat">Strategy</p><span class="work_view">View &rsaquo;</span>
-                  </div></a><a class="work" href="#"><img src="./assets/images/work-7.jpg" alt="Green Desk">
+                    <p class="work_cat">Strategy</p>
+                    <button class="work_view" type="button">Add to cart</button>
+                  </div>
+                </article>
+                <article class="work" id="work-7" data-category="branding"><img src="./assets/images/work-7.jpg" alt="Green Desk">
                   <div class="work_hover">
                     <h3 class="work_title">Green Desk</h3>
-                    <p class="work_cat">Branding</p><span class="work_view">View &rsaquo;</span>
-                  </div></a><a class="work" href="#"><img src="./assets/images/work-8.jpg" alt="Paper Colors">
+                    <p class="work_cat">Branding</p>
+                    <button class="work_view" type="button">Add to cart</button>
+                  </div>
+                </article>
+                <article class="work" id="work-8" data-category="design"><img src="./assets/images/work-8.jpg" alt="Paper Colors">
                   <div class="work_hover">
                     <h3 class="work_title">Paper Colors</h3>
-                    <p class="work_cat">Design</p><span class="work_view">View &rsaquo;</span>
-                  </div></a><a class="work" href="#"><img src="./assets/images/work-9.jpg" alt="Events">
+                    <p class="work_cat">Design</p>
+                    <button class="work_view" type="button">Add to cart</button>
+                  </div>
+                </article>
+                <article class="work" id="work-9" data-category="strategy"><img src="./assets/images/work-9.jpg" alt="Events">
                   <div class="work_hover">
                     <h3 class="work_title">Events</h3>
-                    <p class="work_cat">Strategy</p><span class="work_view">View &rsaquo;</span>
-                  </div></a>
+                    <p class="work_cat">Strategy</p>
+                    <button class="work_view" type="button">Add to cart</button>
+                  </div>
+                </article>
           </div>
         </div>
       </section>
@@ -161,41 +218,64 @@
             <h2 class="section_title">Recent blog posts</h2>
             <p class="section_subtitle">Lorem ipsum dolor sit amet, consetetur sadipscing elitr amet</p>
           </div>
-              <article class="post"><img class="post_img" src="./assets/images/blog-1.jpg" alt="Startup ideas needs to be funded">
+          <article class="post" id="post-1"><img class="post_img" src="./assets/images/blog-1.jpg" alt="Startup ideas needs to be funded">
+            <div>
+              <div class="post_head">
+                <div class="post_date"><b>18</b><span>Oct</span></div>
                 <div>
-                  <div class="post_head">
-                    <div class="post_date"><b>18</b><span>Oct</span></div>
-                    <div>
-                      <h3 class="post_title"><a href="#">Startup ideas needs to be funded</a></h3>
-                      <p class="post_meta">By <a href="#">Khalil Uddin</a> in <a href="#">Development</a></p>
-                    </div>
-                  </div>
-                  <p class="post_text">Lorem ipsum dolor sit amet, consectetur adipiscing elitr, sed diam nonumy eirmod tedundlabore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et erebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit am Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidulabore et dolore aliquayam erat, sed diam</p><a class="post_more" href="#">Read more</a>
+                  <h3 class="post_title"><a href="#">Startup ideas needs to be funded</a></h3>
+                  <p class="post_meta">By <a href="#">Khalil Uddin</a> in <a href="#">Development</a></p>
                 </div>
-              </article>
-              <article class="post"><img class="post_img" src="./assets/images/blog-2.jpg" alt="User interface designing elements">
+              </div>
+              <p class="post_text">Lorem ipsum dolor sit amet, consectetur adipiscing elitr, sed diam nonumy eirmod tedundlabore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et erebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit am Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidulabore et dolore aliquayam erat, sed diam</p><a class="post_more" href="#">Read more</a>
+            </div>
+          </article>
+          <article class="post" id="post-2"><img class="post_img" src="./assets/images/blog-2.jpg" alt="User interface designing elements">
+            <div>
+              <div class="post_head">
+                <div class="post_date"><b>18</b><span>Oct</span></div>
                 <div>
-                  <div class="post_head">
-                    <div class="post_date"><b>18</b><span>Oct</span></div>
-                    <div>
-                      <h3 class="post_title"><a href="#">User interface designing elements</a></h3>
-                      <p class="post_meta">By <a href="#">Khalil Uddin</a> in <a href="#">Development</a></p>
-                    </div>
-                  </div>
-                  <p class="post_text">Lorem ipsum dolor sit amet, consectetur adipiscing elitr, sed diam nonumy eirmod tedundlabore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et erebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit am Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidulabore et dolore aliquayam erat, sed diam</p><a class="post_more" href="#">Read more</a>
+                  <h3 class="post_title"><a href="#">User interface designing elements</a></h3>
+                  <p class="post_meta">By <a href="#">Khalil Uddin</a> in <a href="#">Development</a></p>
                 </div>
-              </article>
+              </div>
+              <p class="post_text">Lorem ipsum dolor sit amet, consectetur adipiscing elitr, sed diam nonumy eirmod tedundlabore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et erebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit am Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidulabore et dolore aliquayam erat, sed diam</p><a class="post_more" href="#">Read more</a>
+            </div>
+          </article>
         </div>
       </section>
       <section class="section section_gray" id="clients">
         <div class="wrapper">
-          <div class="clients"><img src="data:image/png;base64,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tFlydbNJmmllk1y13f2A1HCZY2xL2mTsL98vcFI2W76awH45TpBqTg7K1wsrg95rb+MEx2Waitk2SHrJY7FL3yhSRWTL52wfFMMMpUkKFVwFooy0nN0nAe5T8Jrsk3stZ4RKStQMXpRmKU06E2M4EfZQZVvz1TKXKaqCKxrUDnqvjbKIQ3RRYEudRRdbZac0ids1XY6yfNq5IFPpo15G2za2u5gBwCyitquCHOG01EqYAovy4XSzQWYkrbD6mc/b7JQ4/ruv/wNqOxjNLN6ULFvqOCGKKSY3zUaU00sHFVzlpGN3QSVyu1W+g/3s4gHbiBpgL1/kI8ce2Xi1XAXZKIPzOdOKhhlCC5NVNjts66EY2cxRX1DDXa6Iu+yulqh6milSikbHSymU2J486Kh+nFksU6WctyVsYzJzVNi28yY0SDbz1Vj+NfgaBl9tnDhwt4phXYyE6GS3HJEauSjOa5xqs4gQAQL0Ja3m+5mtLvFvqZEWZtukx2gH7mCHbagIUghUqhbLF1rFKbbKUWny2H++OcxqTBtmyaANo1YbRq02jFptGLXaMGq1YdRqw6jVhlGrDaNWG0atNoxabRi12jBqtWHUasOo1YZRqw2jVhtGrTaMWm0YtdowarVh1GrDqNWGUasNo1YbRq02jFptGLXaMGq18R897ZVLXzIoSgAAACl0RVh0ZGM6Zm9ybWF0AGFwcGxpY2F0aW9uL3ZuZC5hZG9iZS5waG90b3Nob3DkrZ9UAAAAOHRFWHRpY2M6Y29weXJpZ2h0AENvcHlyaWdodCAoYykgMTk5OCBIZXdsZXR0LVBhY2thcmQgQ29tcGFueflXeTcAAAAhdEVYdGljYzpkZXNjcmlwdGlvbgBzUkdCIElFQzYxOTY2LTIuMVet2kcAAAAmdEVYdGljYzptYW51ZmFjdHVyZXIASUVDIGh0dHA6Ly93d3cuaWVjLmNoHH8ATAAAADd0RVh0aWNjOm1vZGVsAElFQyA2MTk2Ni0yLjEgRGVmYXVsdCBSR0IgY29sb3VyIHNwYWNlIC0gc1JHQkRTSKkAAAAVdEVYdHBob3Rvc2hvcDpDb2xvck1vZGUAM1YCs0AAAAAmdEVYdHBob3Rvc2hvcDpJQ0NQcm9maWxlAHNSR0IgSUVDNjE5NjYtMi4xHC9sCwAAACh0RVh0eG1wOkNyZWF0ZURhdGUAMjAxMi0wNi0yMFQyMjowNDoxNS0wNTowMCM8KkQAAAAxdEVYdHhtcDpDcmVhdG9yVG9vbABBZG9iZSBQaG90b3Nob3AgQ0MgMjAxNSAoV2luZG93cynzxfrpAAAAKnRFWHR4bXA6TWV0YWRhdGFEYXRlADIwMTYtMTItMjdUMTE6MTQ6MzgrMDI6MDDuaDPeAAAAKHRFWHR4bXA6TW9kaWZ5RGF0ZQAyMDE2LTEyLTI3VDExOjE0OjM4KzAyOjAw0sxgYAAAADl0RVh0eG1wTU06RG9jdW1lbnRJRAB4bXAuZGlkOjAxODAxMTc0MDcyMDY4MTE4REJCOEY3MTFDMjRGRkFCCODxEAAAAD10RVh0eG1wTU06SW5zdGFuY2VJRAB4bXAuaWlkOmZjZDFjMzZlLWEyZTUtMTU0Ni1hMWRjLTFhNGMzZmRiNDg2YeHv8bYAAABBdEVYdHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRAB4bXAuZGlkOjAxODAxMTc0MDcyMDY4MTE4REJCOEY3MTFDMjRGRkFCoRrT0AAAAABJRU5ErkJggg==" alt="client logo"><img src="data:image/png;base64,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vwyJPc70a1HLbeBwEr6fJEu7EXU+rOVJWvSJwvyr0KcLlrzmicaowyj6QxwHOQxPVzKoqLwOzuwUdWtKg5rvLnGaCTuAW2no4q1EWaP/ulpxVoTdS1cl+0KqKpMBLF/U4xhnRFhlqhFdgmPLj4vTO9yJsyGsNa8/VuQKtiZoff0TP2dDWHe2TJv48C9zd/ob7ak4H8IATD2leDP5+mD/NTodrXt71EjpijtvcaLsBX+d+Vj456gulhPz14qpOBuVHB5wfxu6zkjCavnTlQXT3nmy18XZEAb2j4iXb1pWOivCfgXOxob9KsyERWImLBIzYZGYCYvETFgkZsIiMRMWiZmwSMyERWImLBIzYZGYCYvETFgkZsIiMRMWiZmwSMyERWImLBL/AwDz1wIjp5q4AAAAKXRFWHRkYzpmb3JtYXQAYXBwbGljYXRpb24vdm5kLmFkb2JlLnBob3Rvc2hvcOStn1QAAAA4dEVYdGljYzpjb3B5cmlnaHQAQ29weXJpZ2h0IChjKSAxOTk4IEhld2xldHQtUGFja2FyZCBDb21wYW55+Vd5NwAAACF0RVh0aWNjOmRlc2NyaXB0aW9uAHNSR0IgSUVDNjE5NjYtMi4xV63aRwAAACZ0RVh0aWNjOm1hbnVmYWN0dXJlcgBJRUMgaHR0cDovL3d3dy5pZWMuY2gcfwBMAAAAN3RFWHRpY2M6bW9kZWwASUVDIDYxOTY2LTIuMSBEZWZhdWx0IFJHQiBjb2xvdXIgc3BhY2UgLSBzUkdCRFNIqQAAABV0RVh0cGhvdG9zaG9wOkNvbG9yTW9kZQAzVgKzQAAAACZ0RVh0cGhvdG9zaG9wOklDQ1Byb2ZpbGUAc1JHQiBJRUM2MTk2Ni0yLjEcL2wLAAAAKHRFWHR4bXA6Q3JlYXRlRGF0ZQAyMDEyLTA2LTIwVDIyOjA0OjE1LTA1OjAwIzwqRAAAADF0RVh0eG1wOkNyZWF0b3JUb29sAEFkb2JlIFBob3Rvc2hvcCBDQyAyMDE1IChXaW5kb3dzKfPF+ukAAAAqdEVYdHhtcDpNZXRhZGF0YURhdGUAMjAxNi0xMi0yN1QxMToxNDozOCswMjowMO5oM94AAAAodEVYdHhtcDpNb2RpZnlEYXRlADIwMTYtMTItMjdUMTE6MTQ6MzgrMDI6MDDSzGBgAAAAOXRFWHR4bXBNTTpEb2N1bWVudElEAHhtcC5kaWQ6MDE4MDExNzQwNzIwNjgxMThEQkI4RjcxMUMyNEZGQUII4PEQAAAAPXRFWHR4bXBNTTpJbnN0YW5jZUlEAHhtcC5paWQ6ZmNkMWMzNmUtYTJlNS0xNTQ2LWExZGMtMWE0YzNmZGI0ODZh4e/xtgAAAEF0RVh0eG1wTU06T3JpZ2luYWxEb2N1bWVudElEAHhtcC5kaWQ6MDE4MDExNzQwNzIwNjgxMThEQkI4RjcxMUMyNEZGQUKhGtPQAAAAAElFTkSuQmCC" alt="client logo"><img src="data:image/png;base64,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lpuQLDchWW5CstyEZLkJyXITkuUmJMtNSJabkCw3IVluQrLchGS5CclyE5LlJiTLTUiWm5AsNyFZbkKy3IT8F6vO6JkqeFLnAAAAKXRFWHRkYzpmb3JtYXQAYXBwbGljYXRpb24vdm5kLmFkb2JlLnBob3Rvc2hvcOStn1QAAAA4dEVYdGljYzpjb3B5cmlnaHQAQ29weXJpZ2h0IChjKSAxOTk4IEhld2xldHQtUGFja2FyZCBDb21wYW55+Vd5NwAAACF0RVh0aWNjOmRlc2NyaXB0aW9uAHNSR0IgSUVDNjE5NjYtMi4xV63aRwAAACZ0RVh0aWNjOm1hbnVmYWN0dXJlcgBJRUMgaHR0cDovL3d3dy5pZWMuY2gcfwBMAAAAN3RFWHRpY2M6bW9kZWwASUVDIDYxOTY2LTIuMSBEZWZhdWx0IFJHQiBjb2xvdXIgc3BhY2UgLSBzUkdCRFNIqQAAABV0RVh0cGhvdG9zaG9wOkNvbG9yTW9kZQAzVgKzQAAAACZ0RVh0cGhvdG9zaG9wOklDQ1Byb2ZpbGUAc1JHQiBJRUM2MTk2Ni0yLjEcL2wLAAAAKHRFWHR4bXA6Q3JlYXRlRGF0ZQAyMDEyLTA2LTIwVDIyOjA0OjE1LTA1OjAwIzwqRAAAADF0RVh0eG1wOkNyZWF0b3JUb29sAEFkb2JlIFBob3Rvc2hvcCBDQyAyMDE1IChXaW5kb3dzKfPF+ukAAAAqdEVYdHhtcDpNZXRhZGF0YURhdGUAMjAxNi0xMi0yN1QxMToxNDozOCswMjowMO5oM94AAAAodEVYdHhtcDpNb2RpZnlEYXRlADIwMTYtMTItMjdUMTE6MTQ6MzgrMDI6MDDSzGBgAAAAOXRFWHR4bXBNTTpEb2N1bWVudElEAHhtcC5kaWQ6MDE4MDExNzQwNzIwNjgxMThEQkI4RjcxMUMyNEZGQUII4PEQAAAAPXRFWHR4bXBNTTpJbnN0YW5jZUlEAHhtcC5paWQ6ZmNkMWMzNmUtYTJlNS0xNTQ2LWExZGMtMWE0YzNmZGI0ODZh4e/xtgAAAEF0RVh0eG1wTU06T3JpZ2luYWxEb2N1bWVudElEAHhtcC5kaWQ6MDE4MDExNzQwNzIwNjgxMThEQkI4RjcxMUMyNEZGQUKhGtPQAAAAAElFTkSuQmCC" alt="client logo"><img src="data:image/png;base64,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4MU48GIceDEOvBgHPwFG1dOaUj7s1AAAACl0RVh0ZGM6Zm9ybWF0AGFwcGxpY2F0aW9uL3ZuZC5hZG9iZS5waG90b3Nob3DkrZ9UAAAAOHRFWHRpY2M6Y29weXJpZ2h0AENvcHlyaWdodCAoYykgMTk5OCBIZXdsZXR0LVBhY2thcmQgQ29tcGFueflXeTcAAAAhdEVYdGljYzpkZXNjcmlwdGlvbgBzUkdCIElFQzYxOTY2LTIuMVet2kcAAAAmdEVYdGljYzptYW51ZmFjdHVyZXIASUVDIGh0dHA6Ly93d3cuaWVjLmNoHH8ATAAAADd0RVh0aWNjOm1vZGVsAElFQyA2MTk2Ni0yLjEgRGVmYXVsdCBSR0IgY29sb3VyIHNwYWNlIC0gc1JHQkRTSKkAAAAVdEVYdHBob3Rvc2hvcDpDb2xvck1vZGUAM1YCs0AAAAAmdEVYdHBob3Rvc2hvcDpJQ0NQcm9maWxlAHNSR0IgSUVDNjE5NjYtMi4xHC9sCwAAACh0RVh0eG1wOkNyZWF0ZURhdGUAMjAxMi0wNi0yMFQyMjowNDoxNS0wNTowMCM8KkQAAAAxdEVYdHhtcDpDcmVhdG9yVG9vbABBZG9iZSBQaG90b3Nob3AgQ0MgMjAxNSAoV2luZG93cynzxfrpAAAAKnRFWHR4bXA6TWV0YWRhdGFEYXRlADIwMTYtMTItMjdUMTE6MTQ6MzgrMDI6MDDuaDPeAAAAKHRFWHR4bXA6TW9kaWZ5RGF0ZQAyMDE2LTEyLTI3VDExOjE0OjM4KzAyOjAw0sxgYAAAADl0RVh0eG1wTU06RG9jdW1lbnRJRAB4bXAuZGlkOjAxODAxMTc0MDcyMDY4MTE4REJCOEY3MTFDMjRGRkFCCODxEAAAAD10RVh0eG1wTU06SW5zdGFuY2VJRAB4bXAuaWlkOmZjZDFjMzZlLWEyZTUtMTU0Ni1hMWRjLTFhNGMzZmRiNDg2YeHv8bYAAABBdEVYdHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRAB4bXAuZGlkOjAxODAxMTc0MDcyMDY4MTE4REJCOEY3MTFDMjRGRkFCoRrT0AAAAABJRU5ErkJggg==" alt="client logo"><img src="./assets/images/client-5.png" alt="client logo">
+          <div class="slider clients" id="clients-slider" data-view="5 3 2" data-delay="5000">
+            <div class="slider_viewport">
+              <div class="slider_track">
+                <div class="slider_item clients_item"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAK0AAABQCAQAAADBqj0PAAAAIGNIUk0AAHomAACAhAAA+gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAACYktHRAD/h4/MvwAAAAlwSFlzAAALEgAACxIB0t1+/AAAAAd0SU1FB+oLERISDf2Z6N8AAAh4SURBVHja7Zt7cFTVHYC/s7tJNiEgTXgk5IGUh1BKWktHgcJgUYxCU0ptKZ3SCui0MnWmo6MOM0yfTp12pjP8oZTRFu1QRWDaqqXhZXGmFQIDCEQUMQRiVEgCSXgkbJJNdn/9I0vY+9q7LDnTTud8/HP33N/93XO+e3LuOecOqhuDHgL/7Qr8/2LUasOo1YZRqw2jVhtGrTaMWm0YtdowarVh1GrDqNWGUasNo1YbRq02jFptGLXaMGq1YdRqw6jVhlGrDaNWGyG/gMckghAkhwLuYLbK94h7S7YRGfgVYxJPKffIQ/Ia5wgSIoriVr7NFI/IM7KOCHGyyGc6C1WeS0w3a+R+7rFk6OTnUsVdHlkBDkoLVSnOA1ylVca6xHwiBWrIYKht5SECRGnlFK+wSR5hlmuVmmllBUFiAAgFrtmEZ+UQt/MtyslTndLAmzxDpSxzzdnBee5nHJ2cZjtvydOMUM6M57lkK4txno6UrdpFHVU+Lb8ov+fXDkG9PMdPZIjPY0lLbV7S02+XTaznkixwSaxQzPO94a+kntVMTcTlqVHcSY2s57L82OPaexilYD4P8rj8jt+43BdybGUBIDtFLdqlDtgvM1PW9yrnOCZftsW8I+fo8fdKGmNtPOm4QD2q5vMqJ8RNLYhPrvVSz28HxF5jllrNAf7hcnEAaE8c5/JDznLW7xZp8SJTqeQVn6gWYLuj9A2gLa273PBr7AdqNM9l1KBGqWElY1x6ylR1N1vodL3qenhJorn+pPZ/hVoWsUxdpjZl4AfkcoZGS8wJaSafD9OqRQYzhCV0UOeolFg0uPE6Ib7qEbJUwR6fHtkEFLuesb9UhpFK72bJYoqCcbyc8n7v8w1u5yVL2UvcRyXvpuXJd6x1UqGQE0yylYaBLaISTepjMtNtGo8zzTNnmJEcZZGtVID8geMNlFPseDSKLN4nT/qSmtQJZHncqZu3+R4Ay3iaT6TM42FHuMgkPs8a2qUgEdMozSxUR6VVl9owiguO0myEA0kzhBym2zT1UJYi6xg+cpQFgA/oE3iP7cR5wuU6RZjDfJj0agkRxfs19rpApQKYpG6RjazxiGsQGMYolSNbeSRRtpFi8sknSpsU+r6yM1Db3yA7V1Cs9bld7AbvEgJ2s412JjCHRSrXJSZOB4v5uooOlATolMeS5tjW6GoWDtT+O7zAJYa7q0VRqOCbvMpKsoE2qeMpoAj4mELf2mcw1kYQRqYh234+l49TnP+UEY6yXmAVTwIzWeoqtp88QuQN/Atzi/Iaa7dLmKUDVZ2jCtniMSifooAg/T28WgBeJp9pCkYrlbIl18ig1x4RqHA9IykFT+Mdz3OdtDHPJR9AqXpINvBZmeCZvNf2uxuvR/13YvxFOhPZhxBnLw8TdFU7BYAg83iDxUQ5zMMABCjgTBqeMui1mxnBuDRWI3a+RowdHn3kz4LLgkMBPcBdahq/vOHhxMkB6WIS71JPPfWc5j1KgF0udeqhg/GJ4wdUjEbZJzA3UcNSGnxWe5BBr10vl/lFRg0bp+6UTUwW52M5IjV8F/fdif7gx9UKWStPZPBAk9nIBFbbcqyVrSxwRDYKjE0cD+NLrCfCkustoZYmGepTG99emxxwQZ6RGn7EeJek/vNaeFRN4GcctPWSf8pa5rAg5cUhVlPrO/NNzTHpYLmjdCkx9jryNgDlAzX6Pme5krSdUwYu8xlnnX2IsFMC9NHOGU6Ry5NUuEqII1RLKPFnG6cQtxX6T9Xz8iwTZD5jyaWDOvZwliqWuObsBa7NV6eqefInSmSyLVLAsaaPu5atoxjnTlaxKpE/MMMm4jAwdODXCDVSJiadHQMc496bVVvMNoQAOYxgOXOV1wVljElacceZyEyXqACr1Ffkb/wRIYteQtzGKsZ69Nh8Sri+kbhCNclfWW176ShKHROhIKV8xlbWKENY6XqXB3mBBploqUOA2ZaYVZZ5cpEqE68lSVLN/P4HTowAcdd3qFvkdbWBlMPDFc5KlCGUqZyUOeO2Eesy+Y66uA1FzrJusjxbEaOXsKWkz6fPSRpOfNUaMsV8wNGGUauNDPcQvLk2GnahbOPXRTlHELhVhS3xn0ouPeRZXmZ9dDEUiJCLogfnl4RjIlQo+3jXRaMICvs8ogvIBdolbPvCVi/tlFN0kzNmNwa91+6SdQJQI9aNZqGaOs7TZFuWdkkTuzlu+77Vx3aJAs9Li0C1tFlydbNJmmllk1y13f2A1HCZY2xL2mTsL98vcFI2W76awH45TpBqTg7K1wsrg95rb+MEx2Waitk2SHrJY7FL3yhSRWTL52wfFMMMpUkKFVwFooy0nN0nAe5T8Jrsk3stZ4RKStQMXpRmKU06E2M4EfZQZVvz1TKXKaqCKxrUDnqvjbKIQ3RRYEudRRdbZac0ids1XY6yfNq5IFPpo15G2za2u5gBwCyitquCHOG01EqYAovy4XSzQWYkrbD6mc/b7JQ4/ruv/wNqOxjNLN6ULFvqOCGKKSY3zUaU00sHFVzlpGN3QSVyu1W+g/3s4gHbiBpgL1/kI8ce2Xi1XAXZKIPzOdOKhhlCC5NVNjts66EY2cxRX1DDXa6Iu+yulqh6milSikbHSymU2J486Kh+nFksU6WctyVsYzJzVNi28yY0SDbz1Vj+NfgaBl9tnDhwt4phXYyE6GS3HJEauSjOa5xqs4gQAQL0Ja3m+5mtLvFvqZEWZtukx2gH7mCHbagIUghUqhbLF1rFKbbKUWny2H++OcxqTBtmyaANo1YbRq02jFptGLXaMGq1YdRqw6jVhlGrDaNWG0atNoxabRi12jBqtWHUasOo1YZRqw2jVhtGrTaMWm0YtdowarVh1GrDqNWGUasNo1YbRq02jFptGLXaMGq18R897ZVLXzIoSgAAACl0RVh0ZGM6Zm9ybWF0AGFwcGxpY2F0aW9uL3ZuZC5hZG9iZS5waG90b3Nob3DkrZ9UAAAAOHRFWHRpY2M6Y29weXJpZ2h0AENvcHlyaWdodCAoYykgMTk5OCBIZXdsZXR0LVBhY2thcmQgQ29tcGFueflXeTcAAAAhdEVYdGljYzpkZXNjcmlwdGlvbgBzUkdCIElFQzYxOTY2LTIuMVet2kcAAAAmdEVYdGljYzptYW51ZmFjdHVyZXIASUVDIGh0dHA6Ly93d3cuaWVjLmNoHH8ATAAAADd0RVh0aWNjOm1vZGVsAElFQyA2MTk2Ni0yLjEgRGVmYXVsdCBSR0IgY29sb3VyIHNwYWNlIC0gc1JHQkRTSKkAAAAVdEVYdHBob3Rvc2hvcDpDb2xvck1vZGUAM1YCs0AAAAAmdEVYdHBob3Rvc2hvcDpJQ0NQcm9maWxlAHNSR0IgSUVDNjE5NjYtMi4xHC9sCwAAACh0RVh0eG1wOkNyZWF0ZURhdGUAMjAxMi0wNi0yMFQyMjowNDoxNS0wNTowMCM8KkQAAAAxdEVYdHhtcDpDcmVhdG9yVG9vbABBZG9iZSBQaG90b3Nob3AgQ0MgMjAxNSAoV2luZG93cynzxfrpAAAAKnRFWHR4bXA6TWV0YWRhdGFEYXRlADIwMTYtMTItMjdUMTE6MTQ6MzgrMDI6MDDuaDPeAAAAKHRFWHR4bXA6TW9kaWZ5RGF0ZQAyMDE2LTEyLTI3VDExOjE0OjM4KzAyOjAw0sxgYAAAADl0RVh0eG1wTU06RG9jdW1lbnRJRAB4bXAuZGlkOjAxODAxMTc0MDcyMDY4MTE4REJCOEY3MTFDMjRGRkFCCODxEAAAAD10RVh0eG1wTU06SW5zdGFuY2VJRAB4bXAuaWlkOmZjZDFjMzZlLWEyZTUtMTU0Ni1hMWRjLTFhNGMzZmRiNDg2YeHv8bYAAABBdEVYdHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRAB4bXAuZGlkOjAxODAxMTc0MDcyMDY4MTE4REJCOEY3MTFDMjRGRkFCoRrT0AAAAABJRU5ErkJggg==" alt="client logo"></div>
+                <div class="slider_item clients_item"><img src="data:image/png;base64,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vwyJPc70a1HLbeBwEr6fJEu7EXU+rOVJWvSJwvyr0KcLlrzmicaowyj6QxwHOQxPVzKoqLwOzuwUdWtKg5rvLnGaCTuAW2no4q1EWaP/ulpxVoTdS1cl+0KqKpMBLF/U4xhnRFhlqhFdgmPLj4vTO9yJsyGsNa8/VuQKtiZoff0TP2dDWHe2TJv48C9zd/ob7ak4H8IATD2leDP5+mD/NTodrXt71EjpijtvcaLsBX+d+Vj456gulhPz14qpOBuVHB5wfxu6zkjCavnTlQXT3nmy18XZEAb2j4iXb1pWOivCfgXOxob9KsyERWImLBIzYZGYCYvETFgkZsIiMRMWiZmwSMyERWImLBIzYZGYCYvETFgkZsIiMRMWiZmwSMyERWImLBL/AwDz1wIjp5q4AAAAKXRFWHRkYzpmb3JtYXQAYXBwbGljYXRpb24vdm5kLmFkb2JlLnBob3Rvc2hvcOStn1QAAAA4dEVYdGljYzpjb3B5cmlnaHQAQ29weXJpZ2h0IChjKSAxOTk4IEhld2xldHQtUGFja2FyZCBDb21wYW55+Vd5NwAAACF0RVh0aWNjOmRlc2NyaXB0aW9uAHNSR0IgSUVDNjE5NjYtMi4xV63aRwAAACZ0RVh0aWNjOm1hbnVmYWN0dXJlcgBJRUMgaHR0cDovL3d3dy5pZWMuY2gcfwBMAAAAN3RFWHRpY2M6bW9kZWwASUVDIDYxOTY2LTIuMSBEZWZhdWx0IFJHQiBjb2xvdXIgc3BhY2UgLSBzUkdCRFNIqQAAABV0RVh0cGhvdG9zaG9wOkNvbG9yTW9kZQAzVgKzQAAAACZ0RVh0cGhvdG9zaG9wOklDQ1Byb2ZpbGUAc1JHQiBJRUM2MTk2Ni0yLjEcL2wLAAAAKHRFWHR4bXA6Q3JlYXRlRGF0ZQAyMDEyLTA2LTIwVDIyOjA0OjE1LTA1OjAwIzwqRAAAADF0RVh0eG1wOkNyZWF0b3JUb29sAEFkb2JlIFBob3Rvc2hvcCBDQyAyMDE1IChXaW5kb3dzKfPF+ukAAAAqdEVYdHhtcDpNZXRhZGF0YURhdGUAMjAxNi0xMi0yN1QxMToxNDozOCswMjowMO5oM94AAAAodEVYdHhtcDpNb2RpZnlEYXRlADIwMTYtMTItMjdUMTE6MTQ6MzgrMDI6MDDSzGBgAAAAOXRFWHR4bXBNTTpEb2N1bWVudElEAHhtcC5kaWQ6MDE4MDExNzQwNzIwNjgxMThEQkI4RjcxMUMyNEZGQUII4PEQAAAAPXRFWHR4bXBNTTpJbnN0YW5jZUlEAHhtcC5paWQ6ZmNkMWMzNmUtYTJlNS0xNTQ2LWExZGMtMWE0YzNmZGI0ODZh4e/xtgAAAEF0RVh0eG1wTU06T3JpZ2luYWxEb2N1bWVudElEAHhtcC5kaWQ6MDE4MDExNzQwNzIwNjgxMThEQkI4RjcxMUMyNEZGQUKhGtPQAAAAAElFTkSuQmCC" alt="client logo"></div>
+                <div class="slider_item clients_item"><img src="data:image/png;base64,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lpuQLDchWW5CstyEZLkJyXITkuUmJMtNSJabkCw3IVluQrLchGS5CclyE5LlJiTLTUiWm5AsNyFZbkKy3IT8F6vO6JkqeFLnAAAAKXRFWHRkYzpmb3JtYXQAYXBwbGljYXRpb24vdm5kLmFkb2JlLnBob3Rvc2hvcOStn1QAAAA4dEVYdGljYzpjb3B5cmlnaHQAQ29weXJpZ2h0IChjKSAxOTk4IEhld2xldHQtUGFja2FyZCBDb21wYW55+Vd5NwAAACF0RVh0aWNjOmRlc2NyaXB0aW9uAHNSR0IgSUVDNjE5NjYtMi4xV63aRwAAACZ0RVh0aWNjOm1hbnVmYWN0dXJlcgBJRUMgaHR0cDovL3d3dy5pZWMuY2gcfwBMAAAAN3RFWHRpY2M6bW9kZWwASUVDIDYxOTY2LTIuMSBEZWZhdWx0IFJHQiBjb2xvdXIgc3BhY2UgLSBzUkdCRFNIqQAAABV0RVh0cGhvdG9zaG9wOkNvbG9yTW9kZQAzVgKzQAAAACZ0RVh0cGhvdG9zaG9wOklDQ1Byb2ZpbGUAc1JHQiBJRUM2MTk2Ni0yLjEcL2wLAAAAKHRFWHR4bXA6Q3JlYXRlRGF0ZQAyMDEyLTA2LTIwVDIyOjA0OjE1LTA1OjAwIzwqRAAAADF0RVh0eG1wOkNyZWF0b3JUb29sAEFkb2JlIFBob3Rvc2hvcCBDQyAyMDE1IChXaW5kb3dzKfPF+ukAAAAqdEVYdHhtcDpNZXRhZGF0YURhdGUAMjAxNi0xMi0yN1QxMToxNDozOCswMjowMO5oM94AAAAodEVYdHhtcDpNb2RpZnlEYXRlADIwMTYtMTItMjdUMTE6MTQ6MzgrMDI6MDDSzGBgAAAAOXRFWHR4bXBNTTpEb2N1bWVudElEAHhtcC5kaWQ6MDE4MDExNzQwNzIwNjgxMThEQkI4RjcxMUMyNEZGQUII4PEQAAAAPXRFWHR4bXBNTTpJbnN0YW5jZUlEAHhtcC5paWQ6ZmNkMWMzNmUtYTJlNS0xNTQ2LWExZGMtMWE0YzNmZGI0ODZh4e/xtgAAAEF0RVh0eG1wTU06T3JpZ2luYWxEb2N1bWVudElEAHhtcC5kaWQ6MDE4MDExNzQwNzIwNjgxMThEQkI4RjcxMUMyNEZGQUKhGtPQAAAAAElFTkSuQmCC" alt="client logo"></div>
+                <div class="slider_item clients_item"><img src="data:image/png;base64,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4MU48GIceDEOvBgHPwFG1dOaUj7s1AAAACl0RVh0ZGM6Zm9ybWF0AGFwcGxpY2F0aW9uL3ZuZC5hZG9iZS5waG90b3Nob3DkrZ9UAAAAOHRFWHRpY2M6Y29weXJpZ2h0AENvcHlyaWdodCAoYykgMTk5OCBIZXdsZXR0LVBhY2thcmQgQ29tcGFueflXeTcAAAAhdEVYdGljYzpkZXNjcmlwdGlvbgBzUkdCIElFQzYxOTY2LTIuMVet2kcAAAAmdEVYdGljYzptYW51ZmFjdHVyZXIASUVDIGh0dHA6Ly93d3cuaWVjLmNoHH8ATAAAADd0RVh0aWNjOm1vZGVsAElFQyA2MTk2Ni0yLjEgRGVmYXVsdCBSR0IgY29sb3VyIHNwYWNlIC0gc1JHQkRTSKkAAAAVdEVYdHBob3Rvc2hvcDpDb2xvck1vZGUAM1YCs0AAAAAmdEVYdHBob3Rvc2hvcDpJQ0NQcm9maWxlAHNSR0IgSUVDNjE5NjYtMi4xHC9sCwAAACh0RVh0eG1wOkNyZWF0ZURhdGUAMjAxMi0wNi0yMFQyMjowNDoxNS0wNTowMCM8KkQAAAAxdEVYdHhtcDpDcmVhdG9yVG9vbABBZG9iZSBQaG90b3Nob3AgQ0MgMjAxNSAoV2luZG93cynzxfrpAAAAKnRFWHR4bXA6TWV0YWRhdGFEYXRlADIwMTYtMTItMjdUMTE6MTQ6MzgrMDI6MDDuaDPeAAAAKHRFWHR4bXA6TW9kaWZ5RGF0ZQAyMDE2LTEyLTI3VDExOjE0OjM4KzAyOjAw0sxgYAAAADl0RVh0eG1wTU06RG9jdW1lbnRJRAB4bXAuZGlkOjAxODAxMTc0MDcyMDY4MTE4REJCOEY3MTFDMjRGRkFCCODxEAAAAD10RVh0eG1wTU06SW5zdGFuY2VJRAB4bXAuaWlkOmZjZDFjMzZlLWEyZTUtMTU0Ni1hMWRjLTFhNGMzZmRiNDg2YeHv8bYAAABBdEVYdHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRAB4bXAuZGlkOjAxODAxMTc0MDcyMDY4MTE4REJCOEY3MTFDMjRGRkFCoRrT0AAAAABJRU5ErkJggg==" alt="client logo"></div>
+                <div class="slider_item clients_item"><img src="./assets/images/client-5.png" alt="client logo"></div>
+              </div>
+            </div>
           </div>
           <div class="quote">
-            <blockquote class="quote_text">Hvaing placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Temporibus autem quibusdam et aut officiis debitis aut rerum"</blockquote>
-            <p class="quote_author">John Doe, Google Inc.</p>
+            <div class="quote_item">
+              <blockquote class="quote_text">Hvaing placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Temporibus autem quibusdam et aut officiis debitis aut rerum"</blockquote>
+              <p class="quote_author">John Doe, Google Inc.</p>
+            </div>
+            <div class="quote_item">
+              <blockquote class="quote_text">Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est.</blockquote>
+              <p class="quote_author">Jane Smith, Microsoft</p>
+            </div>
+            <div class="quote_item">
+              <blockquote class="quote_text">Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores repellat.</blockquote>
+              <p class="quote_author">Mark Brown, Apple</p>
+            </div>
           </div>
-          <div class="dots"><span class="active"></span><span></span><span></span></div>
+          <div class="dots">
+            <button class="dot" type="button" aria-label="Testimonial 1"></button>
+            <button class="dot" type="button" aria-label="Testimonial 2"></button>
+            <button class="dot" type="button" aria-label="Testimonial 3"></button>
+          </div>
         </div>
       </section>
       <section class="section" id="contact">
@@ -251,5 +331,19 @@
         <p class="footer_p">© 2015 Startup, designed by Shapedtheme</p>
       </div>
     </footer>
+    <div class="cart empty" id="cart">
+      <div class="cart_window">
+        <div class="cart_head">
+          <h3 class="cart_title">Cart</h3>
+          <button class="cart_close" type="button" aria-label="Close cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+        </div>
+        <ul class="cart_list"></ul>
+        <p class="cart_empty">Your cart is empty</p>
+        <div class="cart_foot">
+          <p class="cart_sum">Total items:<b class="cart_total">0</b></p>
+          <button class="btn btn_dark cart_clear" type="button">Clear cart</button>
+        </div>
+      </div>
+    </div>
   </body>
 </html>

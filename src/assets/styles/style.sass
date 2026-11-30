@@ -11,6 +11,7 @@ html, body
 
 html
     scroll-behavior: smooth
+    scroll-padding-top: 70px
 
 body
     background-color: #fff
@@ -35,6 +36,9 @@ input,
 textarea
     font-family: inherit
 
+.lock
+    overflow: hidden
+
 .wrapper
     margin: 0 auto
     max-width: 1174px
@@ -46,15 +50,31 @@ textarea
     justify-content: space-between
     align-items: center
 
+.topbar
+    position: fixed
+    top: 0
+    left: 0
+    width: 100%
+    z-index: 3
+    background-color: $red
+
 .header_wrapper
     position: relative
-    padding-top: 25px
-    padding-bottom: 25px
+    padding-top: 15px
+    padding-bottom: 15px
     color: #fff
 
     +media(1250)
-        padding-top: 40px
-        padding-bottom: 40px
+        padding-top: 20px
+        padding-bottom: 20px
+
+.header_right
+    display: flex
+    align-items: center
+    gap: 20px
+
+    +media(1250)
+        gap: 28px
 
 .logo a
     display: flex
@@ -91,7 +111,6 @@ textarea
     cursor: pointer
     background: none
     border: none
-    z-index: 2
     width: 28px
     height: 28px
     padding: 0
@@ -117,7 +136,7 @@ textarea
         width: 280px
         height: 100vh
         background: $red
-        z-index: 1003
+        z-index: 1
         transition: .35s
         padding: 80px 30px 40px
         flex-direction: column
@@ -138,7 +157,8 @@ textarea
                 li
                     width: 100%
 
-                    a
+                    a,
+                    .cart_open
                         font-size: 18px
                         display: block
                         width: 100%
@@ -153,7 +173,7 @@ textarea
     opacity: 0
     visibility: hidden
     transition: .3s
-    z-index: 1000
+    z-index: 2
 
     &.active
         opacity: 1
@@ -164,14 +184,14 @@ textarea
     align-items: center
     gap: 28px
 
-.menu li a
+.menu li a,
+.cart_open
     position: relative
     display: inline-block
     font-family: "Montserrat", sans-serif
     font-size: 13px
     font-weight: 500
     color: #fff
-    transition: color .3s
 
     &::before
         content: ""
@@ -186,6 +206,14 @@ textarea
     &:hover
         &::before
             width: 100%
+
+.cart_open
+    padding: 0
+    border: none
+    background: none
+    line-height: inherit
+    text-align: left
+    cursor: pointer
 
 header
     +overlay('../images/hero.jpg', rgba(120, 20, 10, .35))
@@ -204,7 +232,7 @@ header
     align-items: center
     justify-content: center
     text-align: center
-    padding-top: 50px
+    padding-top: 100px
     padding-bottom: 80px
     color: #fff
 
@@ -292,7 +320,7 @@ header
     margin: 0 auto 25px
     border: 1px solid $line
     border-radius: 50%
-    transition: .5s
+    transition: .3s
     color: $red
 
     svg
@@ -327,28 +355,100 @@ header
         gap: 27px
         margin-bottom: 70px
 
-.team
-    display: grid
-    grid-template-columns: 1fr
-    gap: 30px
+.slider
+    position: relative
 
-    +media(480)
-        grid-template-columns: repeat(2, 1fr)
+.slider_viewport
+    overflow: hidden
+    margin: 0 -15px
 
-    +media(1024)
-        grid-template-columns: repeat(4, 1fr)
+.slider_track
+    display: flex
+    flex-wrap: nowrap
+
+.slider_item
+    flex: 0 0 calc(100% / var(--per-view, 4))
+    min-width: 0
+    padding: 0 15px
+
+.slider_btn
+    position: absolute
+    top: calc(50% - 30px)
+    z-index: 1
+    display: flex
+    align-items: center
+    justify-content: center
+    width: 34px
+    height: 34px
+    padding: 0
+    border: none
+    background-color: rgba(255, 255, 255, .9)
+    color: $red
+    cursor: pointer
+    transform: translateY(-50%)
+    transition: .3s
+
+    svg
+        width: 16px
+        height: 16px
+
+    &:hover
+        background-color: $red
+        color: #fff
+
+.slider_prev
+    left: 15px
+
+.slider_next
+    right: 15px
 
 .team_member
     text-align: center
-    max-width: 320px
     width: 100%
-    margin: 0 auto
 
 .team_photo
-    width: 100%
+    position: relative
+    overflow: hidden
     aspect-ratio: 263 / 250
-    object-fit: cover
     margin-bottom: 18px
+
+    img
+        width: 100%
+        height: 100%
+        object-fit: cover
+
+.team_mask
+    position: absolute
+    inset: 0
+    display: flex
+    align-items: flex-end
+    justify-content: center
+    gap: 8px
+    padding-bottom: 20px
+    opacity: 0
+    transition: opacity .3s
+
+    .team_photo:hover &
+        opacity: 1
+
+    a
+        display: flex
+        align-items: center
+        justify-content: center
+        width: 34px
+        height: 34px
+        background-color: #fff
+        color: $red
+        transition: .3s
+
+        &:hover
+            background-color: $red
+            color: #fff
+
+    svg
+        width: 16px
+        height: 16px
+        fill: currentColor
 
 .team_name
     font-family: "Montserrat", sans-serif
@@ -390,8 +490,12 @@ header
 
 .work
     position: relative
+    display: block
     overflow: hidden
     aspect-ratio: 363 / 323
+
+    &.hide
+        display: none
 
     img
         width: 100%
@@ -411,7 +515,8 @@ header
     opacity: 0
     transition: .3s
 
-    .work:hover &
+    .work:hover &,
+    .work:focus-within &
         opacity: 1
 
 .work_title
@@ -426,12 +531,19 @@ header
 .work_view
     display: inline-block
     padding: 10px 24px
+    border: none
     font-family: "Montserrat", sans-serif
     font-size: 12px
     letter-spacing: 1px
     text-transform: uppercase
     background-color: #fff
     color: $red
+    cursor: pointer
+    transition: .3s
+
+    &:hover
+        background-color: $dark
+        color: #fff
 
 .cta
     +overlay('../images/cta.jpg', rgba(192, 48, 28, .75))
@@ -529,30 +641,43 @@ header
     letter-spacing: 1px
     text-transform: uppercase
     color: $red
-    transition: .5s
+    transition: .3s
+
     &:hover
         color: #555555
 
 .clients
-    display: flex
-    flex-wrap: wrap
-    justify-content: center
-    align-items: center
-    gap: 30px 45px
     margin-bottom: 60px
+
+.clients_item
+    display: flex
+    align-items: center
+    justify-content: center
 
     img
         height: 34px
         width: auto
+        max-width: 100%
         opacity: .85
 
         +media(768)
             height: 40px
 
 .quote
+    display: grid
     max-width: 760px
     margin: 0 auto
     text-align: center
+
+.quote_item
+    grid-area: 1 / 1
+    opacity: 0
+    visibility: hidden
+    transition: opacity .6s, visibility .6s
+
+    &.active
+        opacity: 1
+        visibility: visible
 
 .quote_text
     font-size: 16px
@@ -574,15 +699,19 @@ header
     gap: 6px
     margin-top: 35px
 
-    span
-        width: 9px
-        height: 9px
-        border-radius: 50%
-        background-color: $line
-        transition: .5s
+.dot
+    width: 9px
+    height: 9px
+    padding: 0
+    border: none
+    border-radius: 50%
+    background-color: $line
+    cursor: pointer
+    transition: .3s
 
-        &:hover
-            background-color: $red
+    &:hover,
+    &.active
+        background-color: $red
 
 .contact
     display: grid
@@ -714,3 +843,180 @@ footer
 .footer_p
     font-size: 12px
     text-transform: uppercase
+
+.cart
+    position: fixed
+    inset: 0
+    z-index: 4
+    display: none
+    align-items: flex-start
+    justify-content: center
+    padding: 80px 15px 15px
+    background: rgba(0, 0, 0, 0.6)
+
+    &.active
+        display: flex
+
+    &.empty
+        .cart_list,
+        .cart_foot
+            display: none
+
+    &:not(.empty)
+        .cart_empty
+            display: none
+
+.cart_window
+    display: flex
+    flex-direction: column
+    width: 100%
+    max-width: 480px
+    max-height: calc(100vh - 100px)
+    background-color: #fff
+
+.cart_head
+    display: flex
+    justify-content: space-between
+    align-items: center
+    padding: 20px 25px
+    border-bottom: 1px solid $line
+
+.cart_title
+    font-family: "Montserrat", sans-serif
+    font-size: 16px
+    font-weight: 500
+    letter-spacing: 1px
+    text-transform: uppercase
+    color: $dark
+
+.cart_close
+    width: 24px
+    height: 24px
+    padding: 0
+    border: none
+    background: none
+    color: $dark
+    cursor: pointer
+
+    svg
+        width: 100%
+        height: 100%
+        display: block
+
+    &:hover
+        color: $red
+
+.cart_list
+    overflow-y: auto
+    padding: 0 25px
+
+.cart_item
+    display: grid
+    grid-template-columns: 64px 1fr
+    gap: 10px 15px
+    align-items: center
+    padding: 15px 0
+    border-bottom: 1px solid $line
+
+    +media(480)
+        grid-template-columns: 64px 1fr auto
+
+    img
+        width: 64px
+        height: 64px
+        object-fit: cover
+
+    h4
+        font-family: "Montserrat", sans-serif
+        font-size: 13px
+        font-weight: 500
+        text-transform: uppercase
+        color: $dark
+
+    p
+        font-size: 12px
+
+.cart_info
+    min-width: 0
+
+.cart_actions
+    display: flex
+    align-items: center
+    gap: 10px
+    grid-column: 2
+
+    +media(480)
+        grid-column: auto
+
+.cart_counter
+    display: flex
+    align-items: center
+    border: 1px solid $line
+
+.cart_btn
+    width: 28px
+    height: 28px
+    padding: 0
+    border: none
+    background-color: #fff
+    color: $dark
+    font-size: 16px
+    line-height: 1
+    cursor: pointer
+
+    &:hover
+        background-color: $red
+        color: #fff
+
+    &:disabled
+        background-color: #fff
+        color: $line
+        cursor: default
+
+.cart_qty
+    min-width: 28px
+    text-align: center
+    font-family: "Montserrat", sans-serif
+    font-weight: 500
+    color: $dark
+
+.cart_remove
+    width: 28px
+    height: 28px
+    padding: 0
+    border: 1px solid $line
+    background-color: #fff
+    color: $dark
+    font-size: 16px
+    line-height: 1
+    cursor: pointer
+
+    &:hover
+        background-color: $red
+        border-color: $red
+        color: #fff
+
+.cart_empty
+    padding: 40px 25px
+    text-align: center
+
+.cart_foot
+    display: flex
+    justify-content: space-between
+    align-items: center
+    gap: 15px
+    padding: 20px 25px
+    border-top: 1px solid $line
+
+.cart_sum
+    font-family: "Montserrat", sans-serif
+    font-size: 13px
+    text-transform: uppercase
+    color: $dark
+
+    b
+        margin-left: 6px
+        color: $red
+
+.cart_clear
+    padding: 10px 20px

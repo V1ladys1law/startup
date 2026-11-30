@@ -11,11 +11,13 @@ html(lang="en")
         include components/mixins
         .overlay
         header#home
-            div.wrapper.header_wrapper.menu_flex
-                div.logo
-                    a(href="index.html")
-                        span.nazva Startup
-                +menu(navigationMenu)
+            div.topbar
+                div.wrapper.header_wrapper.menu_flex
+                    div.logo
+                        a(href="index.html")
+                            span.nazva Startup
+                    div.header_right
+                        +menu(navigationMenu)
 
             div.hero.wrapper
                 h1.hero_title Welcome to Startup
@@ -28,8 +30,21 @@ html(lang="en")
                         h2.section_title Services
                         p.section_subtitle We offer ipsum dolor sit amet, consetetur sadipscing elitr amet
                     div.services
-                        each info in servicesInfo
-                            +service(info)
+                        article.service#service-1
+                            div.service_icon
+                                <svg viewBox="0 0 40 40"><text x="20" y="30" text-anchor="middle" font-size="32" font-weight="bold" font-family="Georgia, serif" fill="currentColor">A</text></svg>
+                            h3.service_title Clean Typography
+                            p.service_text Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima maxime quam architecto quo inventore harum ex magni, dicta impedit. Lorem ipsum.
+                        article.service#service-2
+                            div.service_icon
+                                <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 12L6 20l8 8M26 12l8 8-8 8M23 9l-6 22"/></svg>
+                            h3.service_title Rock Solid Code
+                            p.service_text Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima maxime quam architecto quo inventore harum ex magni, dicta impedit. Lorem ipsum.
+                        article.service#service-3
+                            div.service_icon
+                                <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3"><circle cx="20" cy="20" r="14"/><circle cx="20" cy="20" r="6"/><path d="M10 10l6 6M30 10l-6 6M10 30l6-6M30 30l-6-6"/></svg>
+                            h3.service_title Expert Support
+                            p.service_text Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima maxime quam architecto quo inventore harum ex magni, dicta impedit. Lorem ipsum.
 
             section#about.section.section_gray
                 div.wrapper
@@ -39,23 +54,30 @@ html(lang="en")
                     div.about_text
                         p Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sediam nonumy eirmod tempor invidunt ut labore et dolore aliquyam erat, sed diam voluptua. At vero eos et accusam et justo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor et dolore aliquyam erat. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt.
                         p Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sediam nonumy eirtempor invidunt ut labore et dolore aliquyam erat, sed diam voluptua. At vero eos eaccusam et justo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor et dolore aliquyam erat. Loreipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod.
-                    div.team
-                        each info in teamInfo
-                            +member(info)
+                    div.slider#team-slider(data-delay="0")
+                        button.slider_btn.slider_prev(type="button", aria-label="Previous")
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+                        div.slider_viewport
+                            div.slider_track
+                                each info, i in teamInfo
+                                    div.slider_item
+                                        +member(info, i)
+                        button.slider_btn.slider_next(type="button", aria-label="Next")
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>
 
             section#works.section
                 div.wrapper
                     div.section_head
                         h2.section_title Latest works
                     ul.filter
-                        li: a.active(href="#works") All
-                        li: a(href="#works") Branding
-                        li: a(href="#works") Design
-                        li: a(href="#works") Development
-                        li: a(href="#works") Strategy
-                    div.works
-                        each info in worksInfo
-                            +work(info)
+                        li: a#filter-all(href="#works", data-filter="all") All
+                        li: a#filter-branding(href="#works", data-filter="branding") Branding
+                        li: a#filter-design(href="#works", data-filter="design") Design
+                        li: a#filter-development(href="#works", data-filter="development") Development
+                        li: a#filter-strategy(href="#works", data-filter="strategy") Strategy
+                    div#works-list.works
+                        each info, i in worksInfo
+                            +work(info, i)
 
             section.cta
                 div.wrapper
@@ -70,21 +92,63 @@ html(lang="en")
                     div.section_head
                         h2.section_title Recent blog posts
                         p.section_subtitle Lorem ipsum dolor sit amet, consetetur sadipscing elitr amet
-                    +post(postsInfo[0], { day: '18', month: 'Oct' })
-                    +post(postsInfo[1], { day: '18', month: 'Oct' })
+                    article.post#post-1
+                        img.post_img(src="assets/images/blog-1.jpg", alt="Startup ideas needs to be funded")
+                        div
+                            div.post_head
+                                div.post_date
+                                    b 18
+                                    span Oct
+                                div
+                                    h3.post_title
+                                        a(href="#") Startup ideas needs to be funded
+                                    p.post_meta
+                                        | By 
+                                        a(href="#") Khalil Uddin
+                                        |  in 
+                                        a(href="#") Development
+                            p.post_text Lorem ipsum dolor sit amet, consectetur adipiscing elitr, sed diam nonumy eirmod tedundlabore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et erebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit am Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidulabore et dolore aliquayam erat, sed diam
+                            a.post_more(href="#") Read more
+                    article.post#post-2
+                        img.post_img(src="assets/images/blog-2.jpg", alt="User interface designing elements")
+                        div
+                            div.post_head
+                                div.post_date
+                                    b 18
+                                    span Oct
+                                div
+                                    h3.post_title
+                                        a(href="#") User interface designing elements
+                                    p.post_meta
+                                        | By 
+                                        a(href="#") Khalil Uddin
+                                        |  in 
+                                        a(href="#") Development
+                            p.post_text Lorem ipsum dolor sit amet, consectetur adipiscing elitr, sed diam nonumy eirmod tedundlabore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et erebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit am Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidulabore et dolore aliquayam erat, sed diam
+                            a.post_more(href="#") Read more
 
             section#clients.section.section_gray
                 div.wrapper
-                    div.clients
-                        each logo in clientsInfo
-                            img(src=`assets/images/${logo}`, alt="client logo")
+                    div.slider.clients#clients-slider(data-view="5 3 2", data-delay="5000")
+                        div.slider_viewport
+                            div.slider_track
+                                each logo in clientsInfo
+                                    div.slider_item.clients_item
+                                        img(src=`assets/images/${logo}`, alt="client logo")
                     div.quote
-                        blockquote.quote_text Hvaing placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Temporibus autem quibusdam et aut officiis debitis aut rerum"
-                        p.quote_author John Doe, Google Inc.
+                        div.quote_item
+                            blockquote.quote_text Hvaing placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Temporibus autem quibusdam et aut officiis debitis aut rerum"
+                            p.quote_author John Doe, Google Inc.
+                        div.quote_item
+                            blockquote.quote_text Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est.
+                            p.quote_author Jane Smith, Microsoft
+                        div.quote_item
+                            blockquote.quote_text Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores repellat.
+                            p.quote_author Mark Brown, Apple
                     div.dots
-                        span.active
-                        span
-                        span
+                        button.dot(type="button", aria-label="Testimonial 1")
+                        button.dot(type="button", aria-label="Testimonial 2")
+                        button.dot(type="button", aria-label="Testimonial 3")
 
             section#contact.section
                 div.wrapper
@@ -125,11 +189,24 @@ html(lang="en")
         footer
             div.wrapper
                 div.footer_socials
-                    +social
-                    +social
-                    +social
-                    +social
+                    each n in [1, 2, 3, 4]
+                        a(href="#", aria-label="Twitter")
+                            <svg viewBox="0 0 640 640"><path d="M523.4 215.7C523.7 220.2 523.7 224.8 523.7 229.3C523.7 368 418.1 527.9 225.1 527.9C165.6 527.9 110.4 510.7 64 480.8C72.4 481.8 80.6 482.1 89.3 482.1C138.4 482.1 183.5 465.5 219.6 437.3C173.5 436.3 134.8 406.1 121.5 364.5C128 365.5 134.5 366.1 141.3 366.1C150.7 366.1 160.1 364.8 168.9 362.5C120.8 352.8 84.8 310.5 84.8 259.5L84.8 258.2C98.8 266 115 270.9 132.2 271.5C103.9 252.7 85.4 220.5 85.4 184.1C85.4 164.6 90.6 146.7 99.7 131.1C151.4 194.8 229 236.4 316.1 240.9C314.5 233.1 313.5 225 313.5 216.9C313.5 159.1 360.3 112 418.4 112C448.6 112 475.9 124.7 495.1 145.1C518.8 140.6 541.6 131.8 561.7 119.8C553.9 144.2 537.3 164.6 515.6 177.6C536.7 175.3 557.2 169.5 576 161.4C561.7 182.2 543.8 200.7 523.4 215.7z"/></svg>
                 div.footer_line
                 p.footer_p © 2015 Startup, designed by Shapedtheme
+
+        div.cart#cart.empty
+            div.cart_window
+                div.cart_head
+                    h3.cart_title Cart
+                    button.cart_close(type="button", aria-label="Close cart")
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg>
+                ul.cart_list
+                p.cart_empty Your cart is empty
+                div.cart_foot
+                    p.cart_sum
+                        | Total items:
+                        b.cart_total 0
+                    button.btn.btn_dark.cart_clear(type="button") Clear cart
 
         script(type="module", src="./main.js")

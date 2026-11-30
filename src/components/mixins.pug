@@ -9,12 +9,6 @@
         { name: 'Contact', link: '#contact' }
     ]
 
-    const servicesInfo = [
-        { icon: 'a', title: 'Clean Typography', active: true },
-        { icon: 'code', title: 'Rock Solid Code', active: false },
-        { icon: 'support', title: 'Expert Support', active: false }
-    ]
-
     const teamInfo = [
         { img: 'team-1.jpg', name: 'Md. Khalil Uddin', role: 'Head of Ideas' },
         { img: 'team-2.jpg', name: 'Rubel Miah', role: 'Lead WordPress Developer' },
@@ -34,21 +28,7 @@
         { img: 'work-9.jpg', title: 'Events', category: 'Strategy' }
     ]
 
-    const postsInfo = [
-        { img: 'blog-1.jpg', title: 'Startup ideas needs to be funded', author: 'Khalil Uddin', category: 'Development' },
-        { img: 'blog-2.jpg', title: 'User interface designing elements', author: 'Khalil Uddin', category: 'Development' }
-    ]
-
     const clientsInfo = ['client-1.png', 'client-2.png', 'client-3.png', 'client-4.png', 'client-5.png']
-
-mixin icon(name)
-    case name
-        when 'a'
-            <svg viewBox="0 0 40 40"><text x="20" y="30" text-anchor="middle" font-size="32" font-weight="bold" font-family="Georgia, serif" fill="currentColor">A</text></svg>
-        when 'code'
-            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 12L6 20l8 8M26 12l8 8-8 8M23 9l-6 22"/></svg>
-        when 'support'
-            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3"><circle cx="20" cy="20" r="14"/><circle cx="20" cy="20" r="6"/><path d="M10 10l6 6M30 10l-6 6M10 30l6-6M30 30l-6-6"/></svg>
 
 mixin menu(items)
     button.burger(type="button", aria-label="Open menu", aria-expanded="false")
@@ -62,47 +42,26 @@ mixin menu(items)
                     each item in items
                         li
                             a(href=item.link)= item.name
-
-mixin service(info)
-    article.service
-        div.service_icon(class=info.active ? 'active' : '')
-            +icon(info.icon)
-        h3.service_title= info.title
-        p.service_text Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima maxime quam architecto quo inventore harum ex magni, dicta impedit. Lorem ipsum.
-
-mixin member(info)
-    article.team_member
-        img.team_photo(src=`assets/images/${info.img}`, alt=info.name)
+                    li
+                        button.cart_open(type="button") Cart
+mixin member(info, i)
+    article.team_member(id=`member-${i + 1}`)
+        div.team_photo
+            img(src=`assets/images/${info.img}`, alt=info.name)
+            div.team_mask
+                a(href="#", aria-label="Facebook")
+                    <svg viewBox="0 0 24 24"><path d="M14 8V6.5c0-.8.2-1.2 1.3-1.2H17V2h-2.6C11.6 2 10 3.7 10 6.2V8H8v3.3h2V22h4V11.3h2.6L17 8h-3z"/></svg>
+                a(href="#", aria-label="Twitter")
+                    <svg viewBox="0 0 640 640"><path d="M523.4 215.7C523.7 220.2 523.7 224.8 523.7 229.3C523.7 368 418.1 527.9 225.1 527.9C165.6 527.9 110.4 510.7 64 480.8C72.4 481.8 80.6 482.1 89.3 482.1C138.4 482.1 183.5 465.5 219.6 437.3C173.5 436.3 134.8 406.1 121.5 364.5C128 365.5 134.5 366.1 141.3 366.1C150.7 366.1 160.1 364.8 168.9 362.5C120.8 352.8 84.8 310.5 84.8 259.5L84.8 258.2C98.8 266 115 270.9 132.2 271.5C103.9 252.7 85.4 220.5 85.4 184.1C85.4 164.6 90.6 146.7 99.7 131.1C151.4 194.8 229 236.4 316.1 240.9C314.5 233.1 313.5 225 313.5 216.9C313.5 159.1 360.3 112 418.4 112C448.6 112 475.9 124.7 495.1 145.1C518.8 140.6 541.6 131.8 561.7 119.8C553.9 144.2 537.3 164.6 515.6 177.6C536.7 175.3 557.2 169.5 576 161.4C561.7 182.2 543.8 200.7 523.4 215.7z"/></svg>
+                a(href="#", aria-label="LinkedIn")
+                    <svg viewBox="0 0 24 24"><path d="M6.9 8.5H3.5V20h3.4V8.5zM5.2 3.5a2 2 0 100 4 2 2 0 000-4zM20 20h-3.4v-5.6c0-1.4-.5-2.3-1.7-2.3-1 0-1.5.7-1.8 1.3-.1.2-.1.5-.1.8V20H9.6V8.5h3.4v1.6c.4-.7 1.3-1.8 3.2-1.8 2.4 0 3.8 1.5 3.8 4.7V20z"/></svg>
         h3.team_name= info.name
         p.team_role= info.role
 
-mixin work(info)
-    a.work(href="#")
+mixin work(info, i)
+    article.work(id=`work-${i + 1}`, data-category=info.category.toLowerCase())
         img(src=`assets/images/${info.img}`, alt=info.title)
         div.work_hover
             h3.work_title= info.title
             p.work_cat= info.category
-            span.work_view View &rsaquo;
-
-mixin post(info, date)
-    article.post
-        img.post_img(src=`assets/images/${info.img}`, alt=info.title)
-        div
-            div.post_head
-                div.post_date
-                    b= date.day
-                    span= date.month
-                div
-                    h3.post_title
-                        a(href="#")= info.title
-                    p.post_meta
-                        | By 
-                        a(href="#")= info.author
-                        |  in 
-                        a(href="#")= info.category
-            p.post_text Lorem ipsum dolor sit amet, consectetur adipiscing elitr, sed diam nonumy eirmod tedundlabore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et erebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit am Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidulabore et dolore aliquayam erat, sed diam
-            a.post_more(href="#") Read more
-
-mixin social
-    a(href="#", aria-label="Twitter")
-        <svg viewBox="0 0 640 640"><path d="M523.4 215.7C523.7 220.2 523.7 224.8 523.7 229.3C523.7 368 418.1 527.9 225.1 527.9C165.6 527.9 110.4 510.7 64 480.8C72.4 481.8 80.6 482.1 89.3 482.1C138.4 482.1 183.5 465.5 219.6 437.3C173.5 436.3 134.8 406.1 121.5 364.5C128 365.5 134.5 366.1 141.3 366.1C150.7 366.1 160.1 364.8 168.9 362.5C120.8 352.8 84.8 310.5 84.8 259.5L84.8 258.2C98.8 266 115 270.9 132.2 271.5C103.9 252.7 85.4 220.5 85.4 184.1C85.4 164.6 90.6 146.7 99.7 131.1C151.4 194.8 229 236.4 316.1 240.9C314.5 233.1 313.5 225 313.5 216.9C313.5 159.1 360.3 112 418.4 112C448.6 112 475.9 124.7 495.1 145.1C518.8 140.6 541.6 131.8 561.7 119.8C553.9 144.2 537.3 164.6 515.6 177.6C536.7 175.3 557.2 169.5 576 161.4C561.7 182.2 543.8 200.7 523.4 215.7z"/></svg>
+            button.work_view(type="button") Add to cart
