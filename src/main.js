@@ -45,7 +45,7 @@ document.querySelector('.slider_prev').onclick = () => team.prepend(team.lastEle
 
 setInterval(() => clients.append(clients.firstElementChild), 5000)
 
-// відгуки
+// текст
 const quotes = document.querySelectorAll('.quote_item')
 const dots = document.querySelectorAll('.dot')
 let current = 0
