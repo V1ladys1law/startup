@@ -146,7 +146,7 @@ document.querySelector('.cart_clear').onclick = () => {
 renderCart()
 
 // трибл клік
-const codeTitle = document.querySelector('#service-2 .service_title')
+const codeTitle = document.querySelector('#service-2')
 
 codeTitle.onclick = e => {
     if (e.detail !== 3) return
